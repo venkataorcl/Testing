@@ -144,3 +144,4 @@ All expense and budget routes require `Authorization: Bearer <token>`.
 - Data is now cloud synced by user account, not browser-only.
 - PWA offline behavior is basic shell caching. Online connection is needed for API sync.
 - If Render free service sleeps, first API call may be slow while it wakes up.
+# Expense-Tracker
